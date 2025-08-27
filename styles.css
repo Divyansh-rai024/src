@@ -1,0 +1,200 @@
+/* ===============================
+   Global Styles
+=================================*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #0f172a; /* dark blue */
+  color: #e2e8f0; /* light gray */
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ===============================
+   Container & Section
+=================================*/
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+section {
+  padding: 80px 0;
+  position: relative;
+}
+
+/* ===============================
+   Hero Section
+=================================*/
+#hero {
+  background: linear-gradient(135deg, #3b82f6, #1e3a8a);
+  text-align: center;
+  color: #fff;
+  padding: 120px 20px;
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.text-color-main {
+  color: #fbbf24; /* amber accent */
+}
+
+.cta-btn {
+  display: inline-block;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-size: 1rem;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease-in-out;
+}
+
+.cta-btn--hero {
+  background: #fbbf24;
+  color: #0f172a;
+}
+
+.cta-btn--hero:hover {
+  background: #facc15;
+  transform: scale(1.05);
+}
+
+.cta-btn--resume {
+  background: transparent;
+  border: 2px solid #fbbf24;
+  color: #fbbf24;
+}
+
+.cta-btn--resume:hover {
+  background: #fbbf24;
+  color: #0f172a;
+}
+
+/* ===============================
+   About Section
+=================================*/
+#about {
+  background: #1e293b;
+  border-radius: 20px;
+  margin: 40px 0;
+  padding: 60px 40px;
+  animation: slideUp 1s ease-in-out;
+}
+
+.about-wrapper__image img {
+  border-radius: 20px;
+  box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.4);
+  transition: transform 0.4s ease-in-out;
+}
+
+.about-wrapper__image img:hover {
+  transform: scale(1.05);
+}
+
+/* ===============================
+   Projects Section
+=================================*/
+#projects {
+  background: #0f172a;
+}
+
+.project-wrapper__text {
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 16px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.project-wrapper__text:hover {
+  transform: translateY(-8px);
+  background: #334155;
+}
+
+.project-wrapper__text-title {
+  font-size: 1.6rem;
+  color: #fbbf24;
+  margin-bottom: 10px;
+}
+
+.project-wrapper__text p {
+  font-size: 1rem;
+  color: #cbd5e1;
+}
+
+/* ===============================
+   Contact Section
+=================================*/
+#contact {
+  text-align: center;
+  background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+  color: #fff;
+  border-radius: 20px;
+}
+
+.contact-wrapper__text {
+  margin-bottom: 20px;
+  font-size: 1.2rem;
+}
+
+/* ===============================
+   Footer
+=================================*/
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #1e293b;
+  color: #94a3b8;
+  margin-top: 40px;
+}
+
+footer .social-links a {
+  color: #fbbf24;
+  margin: 0 10px;
+  font-size: 1.5rem;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+footer .social-links a:hover {
+  color: #facc15;
+  transform: scale(1.2);
+}
+
+/* ===============================
+   Animations
+=================================*/
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
